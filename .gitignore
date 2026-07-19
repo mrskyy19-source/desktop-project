@@ -1,0 +1,9 @@
+*.log
+*.pyc
+__pycache__
+*.db
+*.mp3
+*.zip
+*.pdf
+*.json
+.env

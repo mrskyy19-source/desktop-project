@@ -1,0 +1,4 @@
+# Core engine and CLI work with the standard library only.
+# matplotlib + numpy are optional, used only by crash_simulator.py for plots.
+matplotlib>=3.5
+numpy>=1.21
